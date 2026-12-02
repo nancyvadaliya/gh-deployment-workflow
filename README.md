@@ -1,12 +1,12 @@
 # GitHub Actions Deployment Workflow
-
 ## Project URL
-
-https://nancyvadaliya.github.io/gh-deployment-workflow/
+https://roadmap.sh/projects/gh-deployment-workflow-slug
 
 ## GitHub Repository
-
 https://github.com/nancyvadaliya/gh-deployment-workflow
+
+## Live Website
+https://nancyvadaliya.github.io/gh-deployment-workflow/
 
 ## Project Overview
 
