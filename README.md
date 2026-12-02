@@ -1,6 +1,6 @@
 # GitHub Actions Deployment Workflow
 
-## Project Url
+## Project URL
 https://github.com/nancyvadaliya/gh-deployment-workflow
 
 ## Live Website
