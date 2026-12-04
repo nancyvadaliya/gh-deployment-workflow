@@ -1,7 +1,6 @@
 # GitHub Actions Deployment Workflow
 ## Project URL
- https://roadmap.sh/projects/nancyvadaliya-dns
-
+ https://roadmap.sh/projects/basic-dns
 ## GitHub Repository
 https://github.com/nancyvadaliya/gh-deployment-workflow
 
